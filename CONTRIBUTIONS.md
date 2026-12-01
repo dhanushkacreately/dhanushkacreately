@@ -667,6 +667,16 @@ This file tracks implementation details and impact of all PRs. Updated automatic
   - Changes across lib, routes and static
 
 
+### Add PostHog A/B test for diagram example pages
+- **PR:** https://github.com/creately/diagram-community/pull/1002
+- **Date:** 1 December 2026
+- **Status:** 🟡 Open
+- **Implementation:**
+  - Add PostHog A/B test for diagram example p…
+- **Impact:**
+  - Reliability & UX (docs)
+
+
 ## creately/general-shape-code
 ### Add family tree library
 - **PR:** https://github.com/creately/general-shape-code/pull/1203

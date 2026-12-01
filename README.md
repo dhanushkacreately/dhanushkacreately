@@ -40,7 +40,7 @@ UI/UX Designer working on AI-powered visual collaboration tools at Creately.
 <!-- AUTO-GENERATED SECTION START -->
 <table>
 <tr><th>📊 Total PRs</th><th>✅ Merged</th><th>🟡 Open</th><th>❌ Closed</th><th>💻 Total Commits</th></tr>
-<tr><td>73</td><td>51</td><td>16</td><td>6</td><td>250</td></tr>
+<tr><td>74</td><td>51</td><td>17</td><td>6</td><td>250</td></tr>
 </table>
 
 ### 📦 creately/creately-ai
@@ -122,6 +122,7 @@ UI/UX Designer working on AI-powered visual collaboration tools at Creately.
 <table>
 <colgroup><col width="12%"><col width="38%"><col width="10%"><col width="22%"><col width="18%"></colgroup>
 <tr><th>Date</th><th>Contribution</th><th>Status</th><th>Implementation</th><th>Impact</th></tr>
+<tr><td>1 December 2026</td><td><a href="https://github.com/creately/diagram-community/pull/1002">Add PostHog A/B test for diagram example pages - 1002</a></td><td>🟡 Open</td><td>• Add PostHog A/B test for diagram example p…</td><td>• Reliability & UX (docs)</td></tr>
 <tr><td>10 June 2026</td><td><a href="https://github.com/creately/diagram-community/pull/952">Revert PR #886 diagram example A/B test - 952</a></td><td>✅ Merged</td><td>• Revert PR #886 diagram example A/B test</td><td>• Improved reliability, performance, or user experience</td></tr>
 </table>
 
