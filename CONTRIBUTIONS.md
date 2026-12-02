@@ -603,6 +603,16 @@ This file tracks implementation details and impact of all PRs. Updated automatic
   - Reliability & UX (artifacts)
 
 
+### test(genogram): stabilize E2E fixtures and relationship workflows
+- **PR:** https://github.com/creately/creately-ai/pull/2488
+- **Date:** 2 December 2026
+- **Status:** ✅ Merged
+- **Implementation:**
+  - Stabilize fixture permissions and relation…
+- **Impact:**
+  - Reliability & UX (tests)
+
+
 ## creately/creately-next
 ### feat: add excludeFromPlanCount shape flag to exclude shapes from plan limit counting
 - **PR:** https://github.com/creately/creately-next/pull/16422

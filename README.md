@@ -40,7 +40,7 @@ UI/UX Designer working on AI-powered visual collaboration tools at Creately.
 <!-- AUTO-GENERATED SECTION START -->
 <table>
 <tr><th>📊 Total PRs</th><th>✅ Merged</th><th>🟡 Open</th><th>❌ Closed</th><th>💻 Total Commits</th></tr>
-<tr><td>74</td><td>51</td><td>17</td><td>6</td><td>250</td></tr>
+<tr><td>75</td><td>52</td><td>17</td><td>6</td><td>254</td></tr>
 </table>
 
 ### 📦 creately/creately-ai
@@ -48,6 +48,7 @@ UI/UX Designer working on AI-powered visual collaboration tools at Creately.
 <table>
 <colgroup><col width="12%"><col width="38%"><col width="10%"><col width="22%"><col width="18%"></colgroup>
 <tr><th>Date</th><th>Contribution</th><th>Status</th><th>Implementation</th><th>Impact</th></tr>
+<tr><td>2 December 2026</td><td><a href="https://github.com/creately/creately-ai/pull/2488">test(genogram): stabilize E2E fixtures and relationship workflows - 2488</a></td><td>✅ Merged</td><td>• Stabilize fixture permissions and relation…</td><td>• Reliability & UX (tests)</td></tr>
 <tr><td>20 April 2026</td><td><a href="https://github.com/creately/creately-ai/pull/1433">feat: implement Salesforce shape library with custom SVG rendering an… - 1433</a></td><td>🟡 Open</td><td>• Implement Salesforce shape library with custom SVG rendering an…</td><td>• New capability for end users</td></tr>
 <tr><td>2 June 2026</td><td><a href="https://github.com/creately/creately-ai/pull/1647">[Creately AI]Update Free User and Demo User Shape Limit to 45 Per Account Across Apps   - 1647</a></td><td>🟡 Open</td><td>• Implement shape usage tracking and limits in the Entitlements system</td><td>• Improved reliability, performance, or user experience</td></tr>
 <tr><td>26 May 2026</td><td><a href="https://github.com/creately/creately-ai/pull/1622">fix: enable auto-layout by default when opening or creating a scenario - 1622</a></td><td>🟡 Open</td><td>• Enable auto-layout by default when opening or creating a scenario</td><td>• Improved application reliability</td></tr>
