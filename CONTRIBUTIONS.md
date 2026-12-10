@@ -613,6 +613,16 @@ This file tracks implementation details and impact of all PRs. Updated automatic
   - Reliability & UX (tests)
 
 
+### Add Workforce cost views, budgeting, and draft impact
+- **PR:** https://github.com/creately/creately-ai/pull/2523
+- **Date:** 10 December 2026
+- **Status:** 🟡 Open
+- **Implementation:**
+  - Add workforce cost planning and budgeting
+- **Impact:**
+  - Reliability & UX (CHANGELOG.md)
+
+
 ## creately/creately-next
 ### feat: add excludeFromPlanCount shape flag to exclude shapes from plan limit counting
 - **PR:** https://github.com/creately/creately-next/pull/16422
