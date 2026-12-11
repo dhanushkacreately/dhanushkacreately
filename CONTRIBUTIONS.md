@@ -623,6 +623,16 @@ This file tracks implementation details and impact of all PRs. Updated automatic
   - Reliability & UX (CHANGELOG.md)
 
 
+### fix(genogram): keep viewer map settings local
+- **PR:** https://github.com/creately/creately-ai/pull/2527
+- **Date:** 11 December 2026
+- **Status:** 🟡 Open
+- **Implementation:**
+  - Keep viewer map settings local
+- **Impact:**
+  - Reliability (react-app)
+
+
 ## creately/creately-next
 ### feat: add excludeFromPlanCount shape flag to exclude shapes from plan limit counting
 - **PR:** https://github.com/creately/creately-next/pull/16422
