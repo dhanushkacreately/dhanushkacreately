@@ -633,6 +633,16 @@ This file tracks implementation details and impact of all PRs. Updated automatic
   - Reliability (react-app)
 
 
+### feat(genogram): add McGoldrick-Gerson symbols and relationships
+- **PR:** https://github.com/creately/creately-ai/pull/2534
+- **Date:** 15 December 2026
+- **Status:** 🟡 Open
+- **Implementation:**
+  - Add McGoldrick-Gerson notation
+- **Impact:**
+  - New capability (public)
+
+
 ## creately/creately-next
 ### feat: add excludeFromPlanCount shape flag to exclude shapes from plan limit counting
 - **PR:** https://github.com/creately/creately-next/pull/16422
