@@ -48,8 +48,8 @@ UI/UX Designer working on AI-powered visual collaboration tools at Creately.
 <table>
 <colgroup><col width="12%"><col width="38%"><col width="10%"><col width="22%"><col width="18%"></colgroup>
 <tr><th>Date</th><th>Contribution</th><th>Status</th><th>Implementation</th><th>Impact</th></tr>
-<tr><td>10 December 2026</td><td><a href="https://github.com/creately/creately-ai/pull/2523">Add Workforce cost views, budgeting, and draft impact - 2523</a></td><td>🟡 Open</td><td>• Add workforce cost planning and budgeting</td><td>• Reliability & UX (CHANGELOG.md)</td></tr>
 <tr><td>11 December 2026</td><td><a href="https://github.com/creately/creately-ai/pull/2527">fix(genogram): keep viewer map settings local - 2527</a></td><td>🟡 Open</td><td>• Keep viewer map settings local</td><td>• Reliability (react-app)</td></tr>
+<tr><td>10 December 2026</td><td><a href="https://github.com/creately/creately-ai/pull/2523">Add Workforce cost views, budgeting, and draft impact - 2523</a></td><td>🟡 Open</td><td>• Add workforce cost planning and budgeting</td><td>• Reliability & UX (CHANGELOG.md)</td></tr>
 <tr><td>15 December 2026</td><td><a href="https://github.com/creately/creately-ai/pull/2534">feat(genogram): add McGoldrick-Gerson symbols and relationships - 2534</a></td><td>🟡 Open</td><td>• Add McGoldrick-Gerson notation</td><td>• New capability (public)</td></tr>
 <tr><td>2 December 2026</td><td><a href="https://github.com/creately/creately-ai/pull/2488">test(genogram): stabilize E2E fixtures and relationship workflows - 2488</a></td><td>✅ Merged</td><td>• Stabilize fixture permissions and relation…</td><td>• Reliability & UX (tests)</td></tr>
 <tr><td>20 April 2026</td><td><a href="https://github.com/creately/creately-ai/pull/1433">feat: implement Salesforce shape library with custom SVG rendering an… - 1433</a></td><td>🟡 Open</td><td>• Implement Salesforce shape library with custom SVG rendering an…</td><td>• New capability for end users</td></tr>
